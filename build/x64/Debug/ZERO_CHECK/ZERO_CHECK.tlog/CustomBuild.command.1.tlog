@@ -1,0 +1,10 @@
+^D:\HTML_PROJECT\BUILD\CMAKEFILES\79187DFE5EEB84C3EC5B3523CBA803F4\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/HTML_Project -BD:/HTML_Project/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/HTML_Project/build/MyGTestProject.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,4 @@
+D:/HTML_Project/build/CMakeFiles/my_tests.dir
+D:/HTML_Project/build/CMakeFiles/RUN_TESTS.dir
+D:/HTML_Project/build/CMakeFiles/ALL_BUILD.dir
+D:/HTML_Project/build/CMakeFiles/ZERO_CHECK.dir
